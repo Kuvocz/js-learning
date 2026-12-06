@@ -23,6 +23,7 @@ Every folder holds exercises from one topic.
 
 ## Folders
 
+- `beginning/`: The start where everyone begins `"Hello world :)"`
 - `learning_basics/`: first script with variables and string joining
 - `variables/`: variables exercise
 - `prompts/` and `simple_page/`: asking the user for input
