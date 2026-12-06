@@ -7,7 +7,7 @@ Every folder holds exercises from one topic.
 
 | Chapter | Topic | Folder |
 |---------|-------|--------|
-| 2.1 | Hello, world! | `hello_world.html` |
+| 2.1 | Hello, world! | `beginning/` |
 | 2.4 | Variables (`let`, copying a value into another variable) | `variables/` |
 | 2.4 / 2.8 | Storing strings and joining them with `+` | `learning_basics/` |
 | 2.6 | User input with `prompt`, output with `alert` | `prompts/`, `simple_page/` |
